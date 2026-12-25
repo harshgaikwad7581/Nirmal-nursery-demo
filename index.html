@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nirmal Nursery | Grow Green. Live Beautiful.</title>
+<meta name="claude:search" content="A plant nursery website for Nirmal Nursery. Visitors browse and filter sample plants, try a demo cart, read gardening tips and send a WhatsApp enquiry. Green botanical design with illustrated plants.">
+<meta name="description" content="Nirmal Nursery: indoor, outdoor, flowering, fruit and medicinal plants with gardening guidance.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#f3eee2;--ink:#17301c;--mute:#566554;--forest:#153d22;--leaf:#5c8a2e;--card:#fff;--line:#dfe3d5;box-sizing:border-box;color-scheme:light;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1a11;--soft:#142418;--ink:#eef2e6;--mute:#b0bda9;--card:#182b1d;--line:#2c4431;--leaf:#8cbb55;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1a11;--soft:#142418;--ink:#eef2e6;--mute:#b0bda9;--card:#182b1d;--line:#2c4431;--leaf:#8cbb55;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.65 Jost,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1}h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.8rem}h3{font-size:1.45rem}a{color:inherit;text-decoration:none}
+section{padding:clamp(56px,8vw,110px) max(20px,calc(50% - 570px))}.soft{background:var(--soft)}p{color:var(--mute)}
+.btn{display:inline-block;border:1px solid var(--forest);background:var(--forest);color:#fff;border-radius:40px;padding:11px 24px;font:400 1rem Jost,sans-serif;cursor:pointer}.btn.o{background:none;color:var(--ink);border-color:var(--leaf)}.btn:hover{filter:brightness(1.2)}
+:focus-visible{outline:3px solid #9bc85a;outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center;padding:10px max(16px,calc(50% - 600px))}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:25}
+.brand{display:flex;gap:10px;align-items:center;font:600 1.3rem 'Cormorant Garamond',serif;margin-right:auto;white-space:nowrap}.brand img{width:52px;height:52px}
+nav{display:flex;gap:18px;font-size:.95rem}#menu{display:none}
+.hero{min-height:88vh;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 85% 30%,#5c8a2e44,transparent 55%),var(--soft)}
+h1{font-size:clamp(2.8rem,7vw,5.6rem);margin-bottom:1.2rem}.hero p{max-width:34em;margin-bottom:2rem}.hero .logo{width:min(100%,440px);justify-self:center;filter:drop-shadow(0 24px 40px #0d2a1644)}
+.hero .btn{margin:0 8px 8px 0}.float{position:absolute;width:30px;height:16px;background:var(--leaf);border-radius:100% 0;opacity:.45;animation:f 9s ease-in-out infinite alternate}@keyframes f{to{transform:translate(30px,60px) rotate(120deg)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:22px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}.card:hover{transform:translateY(-5px);box-shadow:0 18px 34px #0d2a1622}
+.art{height:220px;background:linear-gradient(160deg,#f4efe0,#dce7cb);display:block;width:100%;object-fit:cover}
+.body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}.body .row{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}.row .btn{padding:7px 15px;font-size:.9rem}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chips button{font:inherit;font-size:.9rem;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:6px 15px;cursor:pointer}.chips [aria-pressed=true]{background:var(--forest);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}.two .art{height:400px;border-radius:200px 200px 22px 22px}
+.why{border-top:2px solid var(--leaf);padding-top:18px}.why svg{width:42px;height:42px;fill:none;stroke:var(--leaf);stroke-width:1.4;stroke-linecap:round;transition:.3s}.why:hover svg{transform:rotate(-8deg) scale(1.1)}
+.masonry{columns:3 230px;column-gap:16px;margin-top:24px}.masonry figure{break-inside:avoid;margin-bottom:16px;border-radius:20px;overflow:hidden;position:relative}.masonry .art{transition:.4s}.masonry figure:hover .art{transform:scale(1.06)}figcaption{position:absolute;left:12px;bottom:12px;background:#153d22;color:#fff;border-radius:20px;padding:4px 14px;font-size:.9rem}
+details summary{cursor:pointer;color:var(--leaf);font-weight:500}
+blockquote{background:var(--card);border-radius:4px 40px;padding:28px;border:1px solid var(--line)}.star{color:#c99a20;letter-spacing:3px}
+form{display:grid;gap:12px}.err{color:#c0392b;font-size:.95rem}
+footer{background:#0f2e19;color:#e8eedf;padding:56px max(20px,calc(50% - 570px)) 100px}footer p{color:#bfcdb6}footer a{display:block}footer img{width:96px}
+dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:28px;width:min(92vw,430px)}dialog::backdrop{background:#000a}dialog .row{display:flex;justify-content:space-between;gap:10px;margin:10px 0}
+.wa{position:fixed;right:16px;bottom:16px;padding-bottom:11px;margin-bottom:env(safe-area-inset-bottom,0);z-index:15;background:#146c43;border-color:#fff;box-shadow:0 8px 20px #0005}
+@media(max-width:1060px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}header>.cta{display:none}}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}.hero .logo{order:-1;width:240px}.brand{font-size:1.1rem}.brand img{width:42px;height:42px}header .btn{padding:6px 12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><a class="brand" href="#home"><img src="logo.png" alt="">Nirmal Nursery</a>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About Us</a><a href="#plants">Our Plants</a><a href="#gallery">Gallery</a><a href="#tips">Gardening Tips</a><a href="#contact">Contact</a></nav>
+<a class="btn cta" href="#plants">Explore Collection</a><button class="btn o" id="cartBtn">Cart (0)</button><button class="btn o" id="menu" aria-label="Open menu" aria-expanded="false">☰</button></header>
+<main>
+<section class="hero" id="home"><i class="float" style="top:12%;left:46%"></i><i class="float" style="top:72%;left:8%;animation-delay:-4s"></i><i class="float" style="top:20%;right:7%;animation-delay:-7s"></i>
+<div><h1>Bring Nature Closer to Your Life.</h1><p>Discover the beauty of nature with Nirmal Nursery. Explore beautiful plants, transform your surroundings, and create your own green paradise.</p><a class="btn" href="#plants">Explore Plants</a><a class="btn o" href="#contact">Contact Us</a></div>
+<img class="logo" src="logo.png" alt="Nirmal Nursery logo"></section>
+<section id="plants"><h2>Our plant collection</h2><p>Sample plants and prices. Ask us about today’s stock.</p><input id="q" type="search" placeholder="Search plants" aria-label="Search plants" style="margin-top:18px;max-width:420px"><div class="chips" id="chips"></div><div class="grid" id="list" aria-live="polite"></div></section>
+<section id="about" class="soft two"><div><h2>Growing Happiness, One Plant at a Time.</h2><p>Nirmal Nursery began with a simple belief: every home, balcony and courtyard deserves something green. We care about healthy plants and honest advice, whether you are choosing your first money plant or planning a whole garden.</p><br><p>Tell us about your light, space and routine, and we will help you pick plants that can thrive there.</p></div><div id="aboutArt"></div></section>
+<section><h2>Why choose us?</h2><div class="grid" id="why"></div></section>
+<section id="gallery" class="soft"><h2>Featured gallery</h2><div class="masonry" id="gal"></div></section>
+<section id="tips"><h2>Gardening tips</h2><div class="grid" id="blog"></div></section>
+<section class="soft"><h2>What our customers say</h2><p>Sample reviews. Replace with real customer feedback before launch.</p><div class="grid" id="rev"></div></section>
+<section id="contact" class="two" style="align-items:start"><div><h2>Visit or write to us</h2><p>Address: [Your nursery address]<br>Phone: [Your phone number]<br>WhatsApp: [Your WhatsApp number]<br>Email: [hello@yourdomain.com]</p><br><div class="card body" style="min-height:190px;justify-content:center;text-align:center"><h3>Find us on the map</h3><p>[Google Maps location goes here]</p></div></div>
+<form id="form" novalidate><label>Name<input id="n" autocomplete="name"></label><label>Phone number<input id="p" type="tel" autocomplete="tel"></label><label>Email<input id="e" type="email" autocomplete="email"></label><label>Message<textarea id="m" rows="4"></textarea></label><p id="status" role="status"></p><button class="btn" type="button" id="send">Send Message</button></form></section>
+</main>
+<footer><div class="grid"><div><img src="logo.png" alt="Nirmal Nursery"><p>Grow Green. Live Beautiful.<br>Plants and guidance for greener spaces.</p></div><div><h3>Explore</h3><a href="#about">About Us</a><a href="#plants">Our Plants</a><a href="#gallery">Gallery</a><a href="#tips">Gardening Tips</a><a href="#contact">Contact</a></div><div><h3>Categories</h3><div id="fcats"></div></div><div><h3>Contact</h3><p>[Address]<br>[Phone]<br>[Email]</p><p style="display:flex;gap:14px;margin-top:12px"><span title="Add Instagram link">Instagram</span><span title="Add Facebook link">Facebook</span><span title="Add YouTube link">YouTube</span></p></div></div><p style="margin-top:36px">© 2026 Nirmal Nursery. All rights reserved.</p></footer>
+<a class="btn wa" id="wa" target="_blank" rel="noopener">WhatsApp us</a>
+<dialog id="dlg"><div id="dc"></div><button class="btn o" type="button" onclick="this.closest('dialog').close()">Close</button></dialog>
+<script>
+// EDIT HERE: WhatsApp number with country code, digits only (e.g. 9198XXXXXXXX)
+const WHATSAPP='';
+const $=s=>document.querySelector(s),waURL=t=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t);
+const cats=['Indoor Plants','Outdoor Plants','Flowering Plants','Succulents & Cactus','Air Purifying Plants','Decorative Plants','Fruit Plants','Medicinal Plants'];
+// name, category index, description, price, shape, photo file or URL (optional)
+const P=[['Monstera Deliciosa',0,'Bold split leaves for bright rooms.',0,'broad',''],['Areca Palm',1,'Feathery fronds for patios and porches.',1,'palm',''],['Hibiscus',2,'Big blooms that love the sun.',2,'flower',''],['Golden Barrel Cactus',3,'Sculptural and very low on water.',3,'cactus',''],['Snake Plant',4,'Upright leaves, happy with little care.',4,'blade',''],['Croton',5,'Colourful foliage for accent corners.',5,'broad',''],['Lemon Plant',6,'Fragrant leaves and homegrown fruit.',6,'fruit',''],['Tulsi',7,'A treasured herb for sunny spots.',7,'bush','']];
+function art(t,i=0){const c=['#2f6b34','#5c8a2e','#1d4a28'],L=(x,y,r,w,h,k)=>`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0 0C${-w} ${-h*.3} ${-w*.7} ${-h*.8} 0 ${-h}C${w*.7} ${-h*.8} ${w} ${-h*.3} 0 0" fill="${c[k%3]}"/><path d="M0 0V${-h*.8}" stroke="#cfe0a8" stroke-width=".8"/></g>`;
+let s='';if(t=='cactus')s='<ellipse cx="100" cy="120" rx="42" ry="45" fill="#4c7c38"/><path d="M100 75V165M78 82Q60 120 78 158M122 82Q140 120 122 158" stroke="#dbe6a8" stroke-width="3" stroke-dasharray="2 8" fill="none"/>';
+else{const n=t=='bush'||t=='fruit'?17:t=='palm'?13:9;for(let j=0;j<n;j++){const a=-75+j*150/(n-1),h=t=='blade'?95+(j*29)%35:65+(j*37+i*11)%40,w=t=='blade'?11:t=='palm'?9:t=='broad'?34:20;s+=L(100+a/6,165,t=='blade'?a/4:a,w,h,j+i)}}
+if(t=='flower'||t=='fruit')for(const[x,y]of[[72,100],[125,86],[102,128]])s+=t=='fruit'?`<circle cx="${x}" cy="${y}" r="10" fill="#e8c62e"/>`:`<g fill="#cf3f55">${[0,72,144,216,288].map(a=>`<ellipse cx="${x}" cy="${y-9}" rx="7" ry="11" transform="rotate(${a} ${x} ${y})"/>`).join('')}<circle cx="${x}" cy="${y}" r="4" fill="#f4c74a"/></g>`;
+return`<svg class="art" viewBox="0 0 200 220" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${s}<path d="M66 160H134L122 212H78Z" fill="#b7794f"/><path d="M62 157H138V169H62Z" fill="#c98b5e"/></svg>`}
+const pic=(src,t,i,alt)=>src?`<img class="art" src="${src}" alt="${alt}" loading="lazy">`:art(t,i);
+let cat=-1;const cart={};
+$('#chips').innerHTML=['All plants',...cats].map((c,i)=>`<button data-c="${i-1}" aria-pressed="${!i}">${c}</button>`).join('');
+function render(){const q=$('#q').value.toLowerCase().trim();$('#list').innerHTML=P.map((p,i)=>(cat<0||cat==p[1])&&(p[0]+p[2]+cats[p[1]]).toLowerCase().includes(q)?`<article class="card">${pic(p[5],p[4],i,p[0])}<div class="body"><h3>${p[0]}</h3><p>${p[2]}</p><strong>₹ [price]</strong><div class="row"><button class="btn o" data-view="${i}">View Details</button><button class="btn" data-add="${i}">Add to Cart</button></div></div></article>`:'').join('')||'<p>No plants match. Try another name or choose All plants.</p>'}
+function setCat(c){cat=c;document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==c));render()}
+const show=h=>{$('#dc').innerHTML=h;$('#dlg').open||$('#dlg').showModal()};
+function count(){$('#cartBtn').textContent=`Cart (${Object.values(cart).reduce((a,b)=>a+b,0)})`}
+function showCart(){const k=Object.keys(cart);show('<h3>Your cart</h3>'+(k.length?k.map(i=>`<div class="row"><span>${P[i][0]} × ${cart[i]}</span><button class="btn o" data-rm="${i}">Remove one</button></div>`).join('')+`<p>Demo cart, no payment taken.</p><p><a class="btn" target="_blank" rel="noopener" href="${waURL('Hello Nirmal Nursery, I would like to enquire about: '+k.map(i=>P[i][0]+' x '+cart[i]).join(', '))}">Enquire on WhatsApp</a></p><br>`:'<p>Your cart is empty. Add a plant to start an enquiry.</p><br>'))}
+document.addEventListener('click',ev=>{const b=ev.target.closest('button,a');if(!b)return;const d=b.dataset;
+if(d.c)setCat(+d.c);if(d.f){setCat(+d.f)}
+if(d.add){cart[d.add]=(cart[d.add]||0)+1;count();b.textContent='Added to Cart'}
+if(d.view){const p=P[d.view];show(`<h3>${p[0]}</h3><p>${cats[p[1]]}</p><p>${p[2]} Ask us about pot size, light needs and availability.</p><br>`)}
+if(d.rm){--cart[d.rm]||delete cart[d.rm];count();showCart()}
+if(b.id=='cartBtn')showCart();
+if(b.id=='menu'){b.setAttribute('aria-expanded',$('#nav').classList.toggle('open'))}else if(b.closest('#nav'))$('#nav').classList.remove('open')});
+$('#q').oninput=render;render();
+$('#fcats').innerHTML=cats.map((c,i)=>`<a href="#plants" data-f="${i}">${c}</a>`).join('');
+$('#aboutArt').innerHTML=art('palm',1);
+$('#why').innerHTML=[['Healthy & Quality Plants','Cared for and checked before they go home with you.','M20 36V18M20 24C8 24 7 12 7 8c9 0 13 5 13 16M20 18c0-9 6-13 14-13 0 9-4 14-14 13'],['Wide Variety of Plants','Indoor, outdoor, flowering, fruit and herbs.','M6 6h11v11H6zM23 6h11v11H23zM6 23h11v11H6zM23 23h11v11H23z'],['Gardening Guidance','Simple advice on soil, light and watering.','M20 10C14 6 8 7 5 8v25c6-2 11-1 15 2 4-3 9-4 15-2V8c-3-1-9-2-15 2v25'],['Customer Satisfaction','We listen, and help you choose with confidence.','M20 34C-4 19 9 0 20 12 31 0 44 19 20 34']].map(w=>`<div class="why"><svg viewBox="0 0 40 40"><path d="${w[2]}"/></svg><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
+// Gallery: add your own photo paths as the third value
+$('#gal').innerHTML=[['Indoor gardens','broad','',340],['Outdoor landscaping','palm','',240],['Flower collections','flower','',290],['Decorative plants','blade','',250],['Green nursery spaces','bush','',330]].map((g,i)=>`<figure>${pic(g[2],g[1],i,g[0]).replace('class="art"',`class="art" style="height:${g[3]}px"`)}<figcaption>${g[0]}</figcaption></figure>`).join('');
+$('#blog').innerHTML=[['How to care for indoor plants','Place them in bright, indirect light. Wipe dust off leaves, turn pots now and then, and check soil and pests weekly.'],['Best plants for beginners','Try snake plant, money plant, ZZ plant and aloe vera. They forgive an occasional missed watering.'],['How to water plants correctly','Feel the top inch of soil. If dry, water until it drains, then empty the saucer. Succulents should dry out fully.'],['Benefits of having plants at home','Plants add colour and calm, and caring for them gives a pleasant daily routine.'],['Seasonal gardening tips','In summer, water early and offer shade. In the monsoon, improve drainage. In winter, water less and enjoy seasonal flowers.']].map(t=>`<article class="card body"><h3>${t[0]}</h3><details><summary>Read More</summary><p>${t[1]}</p></details></article>`).join('');
+$('#rev').innerHTML=['Healthy plants and patient advice on where to keep them.','A lovely selection. My balcony finally feels alive.','Helpful guidance for a first-time gardener like me.'].map((r,i)=>`<blockquote><div class="star" aria-label="5 out of 5 stars">★★★★★</div><p>${r}</p><strong>[Customer name ${i+1}]</strong></blockquote>`).join('');
+$('#wa').href=waURL('Hello Nirmal Nursery, I have a plant enquiry.');
+$('#form').onsubmit=ev=>ev.preventDefault();$('#send').onclick=ev=>{ev.preventDefault();const [n,p,e,m]=['n','p','e','m'].map(i=>$('#'+i).value.trim()),s=$('#status');
+const bad=!n?'Enter your name.':!/^\+?[\d\s-]{10,15}$/.test(p)?'Enter a phone number with at least 10 digits.':!/^\S+@\S+\.\S+$/.test(e)?'Enter a valid email address.':!m?'Write a short message.':'';
+s.className=bad?'err':'';if(bad){s.textContent=bad;return}
+s.innerHTML=`Your message is ready but not yet sent. <a class="btn" target="_blank" rel="noopener" href="${waURL(`Name: ${n}\nPhone: ${p}\nEmail: ${e}\n${m}`)}">Send on WhatsApp</a>`};
+</script></body></html>
